@@ -23,5 +23,5 @@ $aside_points = isset($aside_points) ? $aside_points : [
       <?php endforeach; ?>
     </ul>
   </div>
-  <small class="tn-auth-foot">&copy; <?= date('Y') ?> LSP Tanindo &middot; Butuh bantuan? <a href="https://wa.me/628176322965" target="_blank" rel="noopener" style="color:#f7b955">0817 6322 965</a></small>
+  <small class="tn-auth-foot">&copy; <?= date('Y') ?> LSP Tanindo &middot; Butuh bantuan? <a href="https://wa.me/6281990000360" target="_blank" rel="noopener" style="color:#f7b955">0819 9000 0360</a></small>
 </aside>

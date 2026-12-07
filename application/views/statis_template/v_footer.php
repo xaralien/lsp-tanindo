@@ -1,12 +1,10 @@
 <?php
 // ==== Informasi kontak LSP Tanindo (ubah di sini saja) ====
 $kontak = [
-  'telp'       => '021-5958 5665',
-  'telp_href'  => 'tel:+622159585665',
-  'wa'         => '0817 6322 965',
-  'wa_href'    => 'https://wa.me/628176322965',
+  'wa'         => '0819 9000 0360',
+  'wa_href'    => 'https://wa.me/6281990000360',
   'email'      => 'admin@lsptanindo.com',
-  'alamat_1'   => 'Sekretariat Vivo Business Park A31 Unit I',
+  'alamat_1'   => 'Sekretariat Vivo Business Park,',
   'alamat_2'   => 'Jl. Pembangunan 3 Karang Anyar, Neglasari,<br />Kota Tangerang, Banten 15121',
   // Embed asli Google Maps "LEMBAGA SERTIFIKASI PROFESI TANI NELAYAN INDONESIA"
   'maps_embed' => 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.8451983096047!2d106.6410738!3d-6.1514809999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f9001e5c0f79%3A0xe06ccf56cfa8b188!2sLEMBAGA%20SERTIFIKASI%20PROFESI%20TANI%20NELAYAN%20INDONESIA!5e0!3m2!1sid!2sid!4v1720581468562!5m2!1sid!2sid',
@@ -38,10 +36,6 @@ $tpl = base_url('template/tanindo/') . 'assets/img/';
       <div>
         <h4>Hubungi Kami</h4>
         <ul class="tn-contact-list">
-          <li>
-            <i class="bi bi-telephone-fill"></i>
-            <div><span>Telepon</span><a href="<?= $kontak['telp_href'] ?>"><?= $kontak['telp'] ?></a></div>
-          </li>
           <li>
             <i class="bi bi-whatsapp"></i>
             <div><span>WhatsApp</span><a href="<?= $kontak['wa_href'] ?>" target="_blank" rel="noopener"><?= $kontak['wa'] ?></a></div>

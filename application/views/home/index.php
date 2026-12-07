@@ -209,6 +209,7 @@
       <div class="tn-partners">
         <div class="tn-partner"><img src="<?= $tpl ?>partners/logo-bnsp.png" alt="Badan Nasional Sertifikasi Profesi" loading="lazy" /></div>
         <div class="tn-partner"><img src="<?= $tpl ?>partners/ktna.png" alt="Kontak Tani Nelayan Andalan" loading="lazy" /></div>
+        <div class="tn-partner"><img src="<?= $tpl ?>partners/logo-pppsi.png" alt="Perkumpulan Penyuluh Pertanian Swadaya Indonesia (PPPSI)" loading="lazy" /></div>
         <div class="tn-partner"><img src="<?= $tpl ?>gallery/logo-tanindo.png" alt="LSP Tanindo" loading="lazy" /></div>
       </div>
     </div>

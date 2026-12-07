@@ -194,7 +194,7 @@
         </div>
         <div class="tn-cta-actions">
           <a href="<?= base_url('auth/register_tanindo') ?>" class="tn-btn tn-btn-accent tn-btn-lg">Daftar Sekarang <i class="bi bi-arrow-right"></i></a>
-          <a href="https://wa.me/6281990000360" target="_blank" rel="noopener" class="tn-btn tn-btn-light tn-btn-lg"><i class="bi bi-whatsapp"></i> Tanya Admin</a>
+          <a href="https://wa.me/628176322965" target="_blank" rel="noopener" class="tn-btn tn-btn-light tn-btn-lg"><i class="bi bi-whatsapp"></i> Tanya Admin</a>
         </div>
       </div>
     </div>

@@ -5,9 +5,9 @@ $kontak = [
   'telp_href'  => 'tel:+6281990000360',
   'wa_href'    => 'https://wa.me/6281990000360',
   'email'      => 'awakbaharikapal@gmail.com',
-  'alamat_1'   => 'Jl. Tebet Barat Dalam Raya No. 15',
-  'alamat_2'   => 'Jakarta Selatan 12810, Indonesia',
-  'maps_query' => 'Jl. Tebet Barat Dalam Raya No. 15, Jakarta Selatan 12810',
+  'alamat_1'   => 'Vivo Business Park, Jl. Pembangunan 3',
+  'alamat_2'   => 'Karang Anyar, Neglasari, Tangerang, Banten',
+  'maps_query' => 'Vivo Business Park, Jl. Pembangunan 3, Karang Anyar, Neglasari, Tangerang, Banten',
 ];
 $tpl = base_url('template/tanindo/') . 'assets/img/';
 ?>
